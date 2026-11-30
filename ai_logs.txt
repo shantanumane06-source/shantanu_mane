@@ -1,0 +1,92 @@
+AI Development Logs
+
+Project: Aeron Systems – Ridgeline Station Data Checker
+Candidate: Shantanu Mane
+
+Log 1: Understanding the Assignment
+
+Prompt:
+Explain the Aeron Systems assignment requirements and identify the main tasks required to complete the project.
+
+Purpose:
+To understand the expected deliverables, dataset structure, station anomalies, and final documentation.
+
+Work performed:
+Reviewed the assignment requirements and identified the need to inspect station data, investigate suspicious readings, prepare a checker, and document decisions.
+
+Log 2: Understanding the Dataset
+
+Prompt:
+Help me understand the station CSV files, GPS data, maintenance logs, and flags.csv. Explain how I can identify unusual sensor readings.
+
+Purpose:
+To understand the available data and identify possible sensor faults.
+
+Work performed:
+Reviewed station readings, compared suspicious values with other stations, and considered maintenance history and GPS information.
+
+Log 3: Developing the Python Checker
+
+Prompt:
+Help me design a Python checker that reads station CSV files, checks missing values, identifies unusual readings, and produces a summary report.
+
+Purpose:
+To plan the validation logic for the application.
+
+Work performed:
+Used AI suggestions to understand CSV processing, validation checks, exception handling, and report generation. The implementation and results must be verified against the actual dataset.
+
+Log 4: Investigating Station S04
+
+Prompt:
+How can I investigate a temperature sensor that reports higher readings during bright afternoons but appears normal at night?
+
+Purpose:
+To investigate the suspicious temperature readings at S04.
+
+Work performed:
+Compared bright-afternoon readings with other stations and reviewed the maintenance notes. Considered possible radiation-shield or exposure problems without assuming an unverified physical cause.
+
+Log 5: Investigating Station S02
+
+Prompt:
+How can I identify a pressure sensor level shift after a pressure-board replacement?
+
+Purpose:
+To investigate the pressure readings at S02.
+
+Work performed:
+Compared readings before and after the replacement. Considered the possibility of an offset and identified calibration against a known reference as a way to confirm the correction.
+
+Log 6: Investigating Station S07
+
+Prompt:
+How can I check whether unusually low wind-speed values are caused by a unit-conversion problem?
+
+Purpose:
+To investigate the wind-speed readings at S07.
+
+Work performed:
+Compared S07 readings with earlier values and nearby stations. Investigated the relationship between metres per second and kilometres per hour. The proposed correction was multiplication by 3.6 and required verification.
+
+Log 7: Testing and Debugging
+
+Prompt:
+Help me identify possible errors in a Python CSV validation script and suggest ways to handle missing files, invalid values, and unexpected data formats.
+
+Purpose:
+To improve the reliability of the checker.
+
+Work performed:
+Reviewed possible input and processing errors. Tested the application with the available station data and checked whether the generated results matched the source records.
+
+Log 8: Reviewing AI Suggestions
+
+Prompt:
+Review the proposed station corrections and identify which conclusions need additional evidence before being accepted.
+
+Purpose:
+To avoid accepting AI suggestions without checking the evidence.
+
+Work performed:
+Reviewed the proposed S02 pressure correction, S04 temperature exclusion, and S07 wind-speed correction. Distinguished between evidence-supported findings and assumptions requiring further investigation.
