@@ -1,0 +1,10 @@
+# the data pack is for this assignment only: never commit it
+ridgeline*/
+*pack*/
+*.zip
+data/
+gps/
+stations.csv
+maintenance_log.md
+variant/
+__pycache__/
